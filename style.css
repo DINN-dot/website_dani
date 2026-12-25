@@ -127,3 +127,100 @@ table {
   border-collapse: collapse;
   border-spacing: 0;
 }
+
+/* actual design */
+
+:root {
+  --text-color: #000000;
+  --bg_color: #242316;
+  --section-color: #55513a;
+  --highlight: #321413;
+  --color3: #cfb7a1;
+  --bordercolor: #a1846c;
+}
+html {
+  margin: 1rem;
+}
+
+* {
+  background-color: var(--bg_color);
+  color: white;
+  margin: 1rem;
+  border: 2px solid var(--bordercolor);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  background-color: inherit;
+}
+
+header {
+  margin: 1rem 2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: var(--section-color);
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: var(--section-color);
+  padding: 1rem 2rem;
+  margin: 1rem 2rem;
+}
+
+body {
+  margin: 1rem 2rem;
+}
+
+a {
+  background-color: inherit;
+  color: var(--highlight);
+
+  margin: 1rem 2rem;
+}
+
+ul {
+  padding: 1rem 2rem;
+  list-style-type: circle;
+  background-color: inherit;
+}
+li {
+  background-color: inherit;
+}
+div {
+  background-color: inherit;
+}
+.container {
+  background-color: inherit;
+  background-color: var(--container-color);
+  margin: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  background-color: var(--section-color);
+}
+
+.bordercard {
+  border-radius: 1rem;
+  background-color: var(--section-color);
+  border: 2px var(--bordercolor) solid;
+}
+
+svg {
+  background-color: inherit;
+  fill: var(--highlight);
+  border-color: var(--highlight);
+  border-radius: 1rem;
+}
